@@ -1,0 +1,12 @@
+#!/usr/bin/env xdg-open
+[Desktop Entry]
+Version=1.2
+Type=Application
+Name=QR Scanner
+Exec=/usr/bin/cutie-qrscanner
+TryExec=/usr/bin/cutie-qrscanner
+Icon=cutie-qrscanner
+Terminal=false
+StartupNotify=false
+Comment=Scan QR codes from camera or image files for Cutie Shell
+Categories=Utility;
